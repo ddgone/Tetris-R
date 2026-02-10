@@ -1,6 +1,19 @@
 [package]
-name = "Tetris-R"
-version = "0.1.0"
-edition = "2024"
+name = "tetris-r"
+version = "0.2.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "A classic Tetris game implemented in Rust using Macroquad"
+repository = "https://github.com/yourusername/tetris-r"
+license = "MIT"
+categories = ["games"]
+keywords = ["tetris", "game", "macroquad", "rust"]
 
 [dependencies]
+macroquad = "0.4.14"
+
+[profile.release]
+lto = true
+opt-level = "z"
+strip = true
+codegen-units = 1
